@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Hi, I'm sarthak vharate</h1>
+        <p>Python Developer | Flask Enthusiast | Web Creator</p>
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('contact') }}">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I'm a passionate web developer with experience in Python, Flask, and front-end development.
+            I love creating clean, modern web applications that make life easier.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Weather App:</strong> A Flask app that shows live weather updates.</li>
+            <li><strong>Blog Site:</strong> A CRUD blog with user authentication.</li>
+            <li><strong>Portfolio:</strong> This very website!</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 sarthak vharate | <a href="mailto:sarthak@example.com">sarthak@example.com</a></p>
+    </footer>
+</body>
+</html>
